@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+chromadb
+transformers
+torch
+dotenv
+streamlit
+openai
